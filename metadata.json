@@ -1,0 +1,5 @@
+{
+  "name": "ClinicSphere AI Reception",
+  "description": "An intelligent management system for medical clinics, featuring appointment scheduling, staff management, and an AI-powered patient communication agent to streamline reception tasks and protect sensitive health data.",
+  "requestFramePermissions": []
+}
